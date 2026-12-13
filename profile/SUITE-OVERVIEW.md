@@ -7,8 +7,8 @@ The map with the public status labels is [profile/README.md](README.md). This pa
 Not a certificate and not a clinical pilot. Commands, the expected Helix line, and the `:18080` versus `:8080` difference: [org profile](README.md#try-it).
 
 1. Helix `make fetch`, then `make prove`, then `make verify-drs`. No Docker. The sibling HelixTest checkout is the SHA in Helix `VERSIONS.lock`, not a tag used in place of that SHA.
-2. [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) `make up` (that is `./run`). Docker. Ferrum pin v0.3.2. That pin is not Ferrum's default branch.
-3. Optional: HelixTest tag v0.1.3 against `http://127.0.0.1:18080`. That tag is not HelixTest's default branch. Longer pack: [Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) `make up`.
+2. [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) `make up` (that is `./run`). Docker. Ferrum pin v0.3.25 (suite 2026.12). That pin is a tag, not Ferrum's default branch.
+3. Optional: HelixTest tag v0.1.8 against `http://127.0.0.1:18080`. That tag is not HelixTest's default branch. Longer pack: [Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) `make up`.
 
 ## Status words
 
@@ -51,7 +51,7 @@ The service named in sc-specs, sc-transport, and Synaptic-Core-Demo is not a pub
 | --- | --- | --- |
 | [Helix](https://github.com/SynapticFour/Helix) | VERIFY CLI. HelixTest already runs; this repository is that suite as a standalone command. Conformance, security behaviour, benchmark. Distinct from HELIOS. | No public status is recorded |
 | [helix-action](https://github.com/SynapticFour/helix-action) | GitHub Action around `helix verify` | No public status is recorded |
-| [helixtest-action](https://github.com/SynapticFour/helixtest-action) | GitHub Action around HelixTest release binaries (default **v0.1.3**) | That tag is not HelixTest's default branch. No public status is recorded |
+| [helixtest-action](https://github.com/SynapticFour/helixtest-action) | GitHub Action around HelixTest release binaries (default **v0.1.7**) | That tag is not HelixTest's default branch. No public status is recorded |
 | [Open-Source-GA4GH-Stack](https://github.com/SynapticFour/Open-Source-GA4GH-Stack) | Upstream OSS Compose/Helm kit, for comparison with Lab Kit | No public status is recorded |
 | [gatk-rs](https://github.com/SynapticFour/gatk-rs) | Independent GATK 4 HaplotypeCaller spine: a Rust caller for germline short variants | No public status is recorded. A version number is not a status |
 | [technical-reports](https://github.com/SynapticFour/technical-reports) | SF-TR series | Publications. No public status is recorded |
