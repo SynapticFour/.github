@@ -26,16 +26,18 @@ The phrases below are the older words this file used. They stay so a reader of a
 
 | Repository | Role | Licence | Public status |
 | --- | --- | --- | --- |
-| [Ferrum](https://github.com/SynapticFour/Ferrum) | GA4GH data and compute plane (DRS, WES, TES, TRS, Beacon v2, htsget, Crypt4GH). Passports are not one of those seven. | BUSL-1.1 | Early use |
+| [Ferrum](https://github.com/SynapticFour/Ferrum) | GA4GH data and compute plane (DRS, WES, TES, TRS, Beacon v2, htsget, Crypt4GH). Passports are not one of those seven. | Apache-2.0 | Early use |
 | [ga4gh-infra](https://github.com/SynapticFour/ga4gh-infra) | Identity plane (OIDC broker, Passports/visas, DUO, ADS, service registry). **Compose is the supported deploy.** Helm is a sketch. | Apache-2.0 | Early use |
 | [Solum](https://github.com/SynapticFour/Solum) | Clinical compliance layer (consent, audit chain, FHIR interchange, field crypto) | BUSL-1.1 | Early use |
-| [BioResearch Assistant](https://github.com/SynapticFour/bioresearch-assistant) | Researcher workbench (literature, phenopackets, local DRS/WES, optional HTTP joins) | BUSL-1.1 | Early use |
-| [Ferrum Lab Kit](https://github.com/SynapticFour/Ferrum-Lab-Kit) | Generate Compose / Helm / systemd around a SHA-pinned Ferrum image | BUSL-1.1 | Early use |
+| [BioResearch Assistant](https://github.com/SynapticFour/bioresearch-assistant) | Researcher workbench (literature, phenopackets, local DRS/WES, optional HTTP joins) | Apache-2.0 | Early use |
+| [Ferrum Lab Kit](https://github.com/SynapticFour/Ferrum-Lab-Kit) | Generate Compose / Helm / systemd around a SHA-pinned Ferrum image | Apache-2.0 | Early use |
 | [ferrum-meta](https://github.com/SynapticFour/ferrum-meta) | LinkML schema and archive profiles. `export` copies a committed fixture (`shutil.copyfile`). | Apache-2.0 |  |
 | [HELIOS](https://github.com/SynapticFour/HELIOS) | Signed pipeline and audit evidence. Reads export JSON from disk. Distinct from [Helix](https://github.com/SynapticFour/Helix) / [HelixTest](https://github.com/SynapticFour/HelixTest) (API checks). | Apache-2.0 | Early use |
 | [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) | Laptop pipeline walkthrough of tagged Ferrum (DRS / WES / TES) | Apache-2.0 |  |
 | [Solum-Demo](https://github.com/SynapticFour/Solum-Demo) | Local Stage-1 walkthrough of tagged Solum (`dev-local.toml`) | Apache-2.0 |  |
 | [SynapticFour-Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) | Evidence pack and pin checkout across products | Apache-2.0 |  |
+
+Ferrum is Apache-2.0 from v0.3.11 on. BioResearch Assistant and Ferrum Lab Kit changed as well. Older versions keep the Business Source License 1.1 they were released under. Each of the three repositories has a `LICENSING-HISTORY.md`.
 
 [HelixTest](https://github.com/SynapticFour/HelixTest) already runs. It is the GA4GH interface check against a running target. The public label is Early use. A green job is a technical signal, not GA4GH certification. Helix is that suite as the `helix` command.
 
