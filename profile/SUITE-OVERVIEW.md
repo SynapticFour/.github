@@ -7,8 +7,8 @@ The map with the public status labels is [profile/README.md](README.md). This pa
 Not a certificate and not a clinical pilot. Commands, the expected Helix line, and the `:18080` versus `:8080` difference: [org profile](README.md#try-it).
 
 1. Helix `make fetch`, then `make prove`, then `make verify-drs`. No Docker. The sibling HelixTest checkout is the SHA in Helix `VERSIONS.lock`, not a tag used in place of that SHA.
-2. [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) `make up` (that is `./run`). Docker. Ferrum pin v0.3.25 (suite 2026.12). That pin is a tag, not Ferrum's default branch.
-3. Optional: HelixTest tag v0.1.8 against `http://127.0.0.1:18080`. That tag is not HelixTest's default branch. Longer pack: [Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) `make up`.
+2. [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) `make up` (that is `./run`). Docker. The Ferrum version is in its [pin file](https://github.com/SynapticFour/Ferrum-GA4GH-Demo/blob/main/PINNED_VERSIONS.txt). That pin is a tag, not Ferrum's default branch.
+3. Optional: the HelixTest release that Ferrum names in `VERSIONS.lock`, against `http://127.0.0.1:18080`. That tag is not HelixTest's default branch. Longer pack: [Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) `make up`.
 
 ## Status words
 
@@ -32,7 +32,7 @@ The phrases below are the older words this file used. They stay so a reader of a
 | [BioResearch Assistant](https://github.com/SynapticFour/bioresearch-assistant) | Researcher workbench (literature, phenopackets, local DRS/WES, optional HTTP joins) | Apache-2.0 | Early use |
 | [Ferrum Lab Kit](https://github.com/SynapticFour/Ferrum-Lab-Kit) | Generate Compose / Helm / systemd around a SHA-pinned Ferrum image | Apache-2.0 | Early use |
 | [ferrum-meta](https://github.com/SynapticFour/ferrum-meta) | LinkML schema and archive profiles. `export` copies a committed fixture (`shutil.copyfile`). | Apache-2.0 |  |
-| [HELIOS](https://github.com/SynapticFour/HELIOS) | Signed pipeline and audit evidence. Reads export JSON from disk. Distinct from [Helix](https://github.com/SynapticFour/Helix) / [HelixTest](https://github.com/SynapticFour/HelixTest) (API checks). | Apache-2.0 | Early use |
+| [HELIOS](https://github.com/SynapticFour/HELIOS) | Signed record of a pipeline run, and signed audit evidence. Reads what Nextflow, Snakemake or miniwdl left on disk, and finished runs from Ferrum's API. Distinct from [Helix](https://github.com/SynapticFour/Helix) / [HelixTest](https://github.com/SynapticFour/HelixTest) (API checks). | Apache-2.0 | Early use |
 | [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) | Laptop pipeline walkthrough of tagged Ferrum (DRS / WES / TES) | Apache-2.0 |  |
 | [Solum-Demo](https://github.com/SynapticFour/Solum-Demo) | Local Stage-1 walkthrough of tagged Solum (`dev-local.toml`) | Apache-2.0 |  |
 | [SynapticFour-Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) | Evidence pack and pin checkout across products | Apache-2.0 |  |
@@ -53,7 +53,7 @@ The service named in sc-specs, sc-transport, and Synaptic-Core-Demo is not a pub
 | --- | --- | --- |
 | [Helix](https://github.com/SynapticFour/Helix) | VERIFY CLI. HelixTest already runs; this repository is that suite as a standalone command. Conformance, security behaviour, benchmark. Distinct from HELIOS. | No public status is recorded |
 | [helix-action](https://github.com/SynapticFour/helix-action) | GitHub Action around `helix verify` | No public status is recorded |
-| [helixtest-action](https://github.com/SynapticFour/helixtest-action) | GitHub Action around HelixTest release binaries (default **v0.1.7**) | That tag is not HelixTest's default branch. No public status is recorded |
+| [helixtest-action](https://github.com/SynapticFour/helixtest-action) | GitHub Action around HelixTest release binaries (the default is in its `action.yml`) | That tag is not HelixTest's default branch. No public status is recorded |
 | [Open-Source-GA4GH-Stack](https://github.com/SynapticFour/Open-Source-GA4GH-Stack) | Upstream OSS Compose/Helm kit, for comparison with Lab Kit | No public status is recorded |
 | [gatk-rs](https://github.com/SynapticFour/gatk-rs) | Independent GATK 4 HaplotypeCaller spine: a Rust caller for germline short variants | No public status is recorded. A version number is not a status |
 | [technical-reports](https://github.com/SynapticFour/technical-reports) | SF-TR series | Publications. No public status is recorded |
