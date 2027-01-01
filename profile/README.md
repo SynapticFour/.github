@@ -10,12 +10,16 @@ The same pages exist in German under `/de/` and in French under `/fr/`.
 
 Each repository's public status is in the table. This profile has no separate stage. An empty status means the claims registry records no stage.
 
+## See the results first
+
+[Ferrum, tested](https://synapticfour.com/en/ferrum/tests/): published workflows that ran through Ferrum unchanged, what came out, and what that does not show. The signed records are in [Ferrum's evidence folder](https://github.com/SynapticFour/Ferrum/tree/main/docs/evidence/2027-01-01-test-round).
+
 ## Try it
 
 About 30 minutes. Not a certificate and not a clinical pilot. A HelixTest run is not certification from GA4GH, a set of shared interfaces for genomic and health data. Registry: FERRUM-MATURITY-001, HELIXTEST-MATURITY-001.
 
 1. In this set of repositories, with no extra services: [Helix](https://github.com/SynapticFour/Helix) and a sibling [HelixTest](https://github.com/SynapticFour/HelixTest) checkout at `HELIXTEST_SHA` in Helix `VERSIONS.lock`. The commands are `make fetch`, then `make prove`, then `make verify-drs`. Expect the line `Helix prove OK (in-process fixtures; not Ferrum, not certification).` The steps are in [Helix getting started](https://github.com/SynapticFour/Helix/blob/main/docs/GETTING-STARTED.md). `make fetch` needs a network. `make prove` does not need Docker or Ferrum.
-2. With Docker: [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) at the Ferrum version in its [pin file](https://github.com/SynapticFour/Ferrum-GA4GH-Demo/blob/main/PINNED_VERSIONS.txt). WEB-VERSION-001 records an earlier laptop run against pin v0.3.23; the demo's last recorded run used v0.3.24. `make up` is `./run`. Expect `results/RUN_MANIFEST.json`. The gateway listens on `http://127.0.0.1:18080`. hap.py F1 of 0 on that synthetic slice is expected. The pin is a Ferrum release tag. Ferrum's default branch may be ahead of it. A later Ferrum commit is not covered until the pin file moves.
+2. With Docker: [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) at the Ferrum version in its [pin file](https://github.com/SynapticFour/Ferrum-GA4GH-Demo/blob/main/PINNED_VERSIONS.txt). `./run` is the command. Expect `results/RUN_MANIFEST.json`. The gateway listens on `http://127.0.0.1:18080`. The synthetic data hold two variants that a caller should find, so an F1 of 1.0 is expected; it says nothing about real genomes. The pin is a Ferrum release tag. Ferrum's default branch may be ahead of it. A later Ferrum commit is not covered until the pin file moves.
 
 Optional, with the demo still up: the HelixTest release that Ferrum names in [`VERSIONS.lock`](https://github.com/SynapticFour/Ferrum/blob/main/VERSIONS.lock) as `HELIXTEST_REF`. HelixTest's default branch may be ahead of it. `GATEWAY_BASE=http://127.0.0.1:18080 helixtest --all --mode ferrum --only drs`. The default Ferrum profile in HelixTest uses port 8080. This demo uses port 18080. The report is a technical signal, not a certificate.
 
@@ -40,10 +44,10 @@ One row per public repository. Early use is the public label where the registry 
 | [ferrum-meta](https://github.com/SynapticFour/ferrum-meta) | tool | ferrum-meta is a form for the facts a Ferrum node keeps about a study, a sample, and a file. |  | [Ferrum](https://synapticfour.com/en/ferrum/) |
 | [gatk-rs](https://github.com/SynapticFour/gatk-rs) | tool | gatk-rs is a Rust caller for germline short variants on an interval that is already sequenced. |  | [Open tools](https://synapticfour.com/en/offene-werkzeuge/) |
 | [Open-Source-GA4GH-Stack](https://github.com/SynapticFour/Open-Source-GA4GH-Stack) | tool | This kit runs upstream GA4GH services side by side, so a lab can compare that arrangement with an integrated lab kit. |  | [Open code](https://synapticfour.com/en/technical/code/) |
-| [S4MP](https://github.com/SynapticFour/S4MP) | tool | S4MP suggests Java-to-Rust correspondences from names and tokens, and its certify command records a confirmed review rather than semantic equivalence. |  | [Technical hub](https://synapticfour.com/en/technical/) |
 | [sc-specs](https://github.com/SynapticFour/sc-specs) | tool | sc-specs publishes API specifications for object identity, tasks, workflows, discovery, and provenance, for a service whose repository is not public. |  | [Technical hub](https://synapticfour.com/en/technical/) |
 | [sc-transport](https://github.com/SynapticFour/sc-transport) | tool | sc-transport is delivery code for telemetry of a service whose repository is not public. |  | [Technical hub](https://synapticfour.com/en/technical/) |
-| [vibecheck](https://github.com/SynapticFour/vibecheck) | tool | vibecheck scans a codebase on the machine that runs it, and that scan does not leave the machine. |  | [Technical hub](https://synapticfour.com/en/technical/) |
+| [crypt4gh-rs](https://github.com/SynapticFour/crypt4gh-rs) | tool | crypt4gh-rs is the library our products use to read and write Crypt4GH, the encrypted file format of GA4GH; it is a fork with security and correctness fixes. |  | [Open code](https://synapticfour.com/en/technical/code/) |
+| [crypt4gh-testkit](https://github.com/SynapticFour/crypt4gh-testkit) | tool | crypt4gh-testkit holds test files and runners that check whether a Crypt4GH program reads and refuses what it should. |  | [Open code](https://synapticfour.com/en/technical/code/) |
 | [Ferrum-GA4GH-Demo](https://github.com/SynapticFour/Ferrum-GA4GH-Demo) | demo | This demonstration runs a tagged Ferrum on a laptop so a person can see file ingest, a workflow, and a task finish. |  | [Ferrum](https://synapticfour.com/en/ferrum/) |
 | [Solum-Demo](https://github.com/SynapticFour/Solum-Demo) | demo | This demonstration runs a pinned Solum on a laptop so a person can see Stage-1 consent, an access check, and an audit log. |  | [Solum](https://synapticfour.com/en/solum/) |
 | [SynapticFour-Showcase](https://github.com/SynapticFour/SynapticFour-Showcase) | demo | This showcase is a guided path through pinned product revisions, so a reader can see those revisions run together. |  | [Open code](https://synapticfour.com/en/technical/code/) |
